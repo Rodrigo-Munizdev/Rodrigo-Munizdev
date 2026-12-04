@@ -10,9 +10,6 @@
   <img src="perfil-github/assets/invisible.svg" width="100%" alt="What happens after the click: a request travels from the browser through Controller, Service and Repository to the database, and comes back as 200 OK" />
 </p>
 
-<p align="center">
-  <img src="perfil-github/assets/projects.svg" width="100%" alt="Projects. Finance (CS50, Harvard): a stock trading web app in Python and Flask, with authentication, a relational SQLite model, real-time portfolio queries and an external quote API" />
-</p>
 
 <p align="center">
   <img src="perfil-github/assets/skills.svg" width="100%" alt="Clean code behind every screen. Skills: Java, Spring Boot, SQL, REST APIs, unit tests, AWS, Git and GitHub, Claude Code" />
