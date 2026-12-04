@@ -18,6 +18,4 @@
   <img src="skills.svg" width="100%" alt="Código limpo por trás de cada tela. Habilidades: Java, Spring Boot, SQL, APIs REST, testes unitários, AWS, Git e GitHub, Claude Code" />
 </p>
 
-<p align="center">
-  <img src="footer.svg" width="100%" alt="MUNIZ escrito em pontos" />
-</p>
+<img src="rodape.svg" width="100%" alt="MUNIZ escrito em pontos" />
