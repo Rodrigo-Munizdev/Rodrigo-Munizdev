@@ -11,11 +11,9 @@
 </p>
 
 <p align="center">
-  <img src="projects.svg" width="100%" alt="Projetos. Finance (CS50, Harvard): aplicação de compra e venda de ações em Python e Flask, com autenticação, modelo relacional em SQLite, consultas do portfólio em tempo real e API externa de cotações" />
+  <img src="habilidades-3.svg" width="100%" alt="Código limpo por trás de cada tela. Habilidades: Java, Spring Boot, SQL, APIs REST, testes unitários, AWS, Git e GitHub, IA" />
 </p>
 
 <p align="center">
-  <img src="habilidades-3.svg" width="100%" alt="Código limpo por trás de cada tela. Habilidades: Java, Spring Boot, SQL, APIs REST, testes unitários, AWS, Git e GitHub, Claude Code" />
+  <img src="rodape.svg" width="100%" alt="MUNIZ escrito em pontos" />
 </p>
-
-<img src="rodape.svg" width="100%" alt="MUNIZ escrito em pontos" />
