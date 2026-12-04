@@ -12,7 +12,7 @@
 
 
 <p align="center">
-  <img src="perfil-github/assets/skills.svg" width="100%" alt="Clean code behind every screen. Skills: Java, Spring Boot, SQL, REST APIs, unit tests, AWS, Git and GitHub, Claude Code" />
+  <img src="perfil-github/assets/skills.svg" width="100%" alt="Clean code behind every screen. Skills: Java, Spring Boot, SQL, REST APIs, unit tests, AWS, Git and GitHub, IA" />
 </p>
 
 
