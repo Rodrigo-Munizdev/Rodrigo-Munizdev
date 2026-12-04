@@ -10,14 +10,6 @@
 >
 > Building professional connections through technical collaboration, knowledge sharing, and networking.
 
-![Language](https://img.shields.io/badge/Language-pt--br-white?style=flat)
-
-> Estudante de Engenharia de Software com foco em desenvolvimento back-end usando Java, Spring Boot, SQL, APIs REST e testes unitários. Tenho experiência profissional em ambientes industriais e corporativos, o que me dá uma visão prática no desenvolvimento de soluções para automação de processos e melhoria da eficiência operacional.
->
-> Em constante evolução técnica, desenvolvo projetos práticos aplicando princípios de programação orientada a objetos, arquitetura em camadas, integração de APIs, versionamento (Git/GitHub) e boas práticas de desenvolvimento, incluindo código limpo, de fácil manutenção e escalável.
->
-> Construindo conexões profissionais por meio de colaboração técnica, troca de conhecimento e networking.
-
 ## Tech stack
 
 <p align="left">
