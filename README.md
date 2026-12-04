@@ -1,23 +1,27 @@
-### Back-end Developer · Software Engineering Student
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigo-pmuniz)
-
-![Language](https://img.shields.io/badge/Language-en-white?style=flat)
-
-> Software Engineering student focused on back-end development using Java, Spring Boot, SQL, REST APIs, and unit testing. I have professional experience in industrial and corporate environments, providing a practical perspective on developing solutions for process automation and operational efficiency improvements.
->
-> Continuously expanding my technical skills, I work on practical projects applying object-oriented programming principles, layered architecture, API integration, version control (Git/GitHub), and development best practices, including writing clean, maintainable, and scalable code.
->
-> Building professional connections through technical collaboration, knowledge sharing, and networking.
-
-## Tech stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,flask,sqlite,aws,git,github&perline=8" alt="Java, Spring Boot, Python, Flask, SQLite, AWS, Git, GitHub" />
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Rodrigo Muniz, back-end developer: Java, Spring Boot, SQL, AWS" />
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/rodrigo-pmuniz"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
+</p>
 
-## Languages
+<p align="center">
+  <img src="assets/invisible.svg" width="100%" alt="What happens after the click: a request travels from the browser through Controller, Service and Repository to the database, and comes back as 200 OK" />
+</p>
 
-Portuguese (native) · English (basic to intermediate)
+<p align="center">
+  <img src="assets/projects.svg" width="100%" alt="Projects. Finance (CS50, Harvard): a stock trading web app in Python and Flask, with authentication, a relational SQLite model, real-time portfolio queries and an external quote API" />
+</p>
 
+<p align="center">
+  <img src="assets/skills.svg" width="100%" alt="Clean code behind every screen. Skills: Java, Spring Boot, SQL, REST APIs, unit tests, AWS, Git and GitHub, Claude Code" />
+</p>
+
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="How I work: understand the problem, model, build with tests, ship and document. Certifications: CS50x (Harvard), Java Foundations (Oracle), AWS Cloud Practitioner Essentials, Cloud Computing (Google), Gemini Enterprise Agent Ready (Google Developer), Claude Code 101 (Anthropic). Education: Software Engineering at Unoeste; Logistics Technician at Univitória TEC. Languages: Portuguese (native), English (intermediate)" />
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="MUNIZ, written in halftone dots" />
+</p>
