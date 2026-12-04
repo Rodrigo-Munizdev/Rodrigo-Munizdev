@@ -18,9 +18,6 @@
   <img src="perfil-github/assets/skills.svg" width="100%" alt="Clean code behind every screen. Skills: Java, Spring Boot, SQL, REST APIs, unit tests, AWS, Git and GitHub, Claude Code" />
 </p>
 
-<p align="center">
-  <img src="perfil-github/assets/about.svg" width="100%" alt="How I work: understand the problem, model, build with tests, ship and document. Certifications: CS50x (Harvard), Java Foundations (Oracle), AWS Cloud Practitioner Essentials, Cloud Computing (Google), Gemini Enterprise Agent Ready (Google Developer), Claude Code 101 (Anthropic). Education: Software Engineering at Unoeste; Logistics Technician at Univitória TEC. Languages: Portuguese (native), English (intermediate)" />
-</p>
 
 <p align="center">
   <img src="perfil-github/assets/footer.svg" width="100%" alt="MUNIZ, written in halftone dots" />
