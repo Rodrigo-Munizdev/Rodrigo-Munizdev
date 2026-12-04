@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="skills.svg" width="100%" alt="Código limpo por trás de cada tela. Habilidades: Java, Spring Boot, SQL, APIs REST, testes unitários, AWS, Git e GitHub, Claude Code" />
+  <img src="habilidades-3.svg" width="100%" alt="Código limpo por trás de cada tela. Habilidades: Java, Spring Boot, SQL, APIs REST, testes unitários, AWS, Git e GitHub, Claude Code" />
 </p>
 
 <img src="rodape.svg" width="100%" alt="MUNIZ escrito em pontos" />
