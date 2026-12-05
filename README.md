@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="hero.svg" width="100%" alt="Sobre: estudante de Engenharia de Software com foco em desenvolvimento back-end usando Java, Spring Boot, SQL, APIs REST e testes unitários" />
+  <img src="sobre.svg" width="100%" alt="Sobre: estudante de Engenharia de Software com foco em desenvolvimento back-end usando Java, Spring Boot, SQL, APIs REST e testes unitários" />
 </p>
 
 <p align="center">
@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
-  <img src="invisible.svg" width="100%" alt="O que acontece depois do clique: uma requisição sai do navegador, passa por Controller, Service e Repository até o banco de dados e volta como 200 OK" />
+  <img src="invisivel.svg" width="100%" alt="O que acontece depois do clique: uma requisição sai do navegador, passa por Controller, Service e Repository até o banco de dados e volta como 200 OK" />
 </p>
 
 <p align="center">
-  <img src="habilidades-3.svg" width="100%" alt="Código limpo por trás de cada tela. Habilidades: Java, Spring Boot, SQL, APIs REST, testes unitários, AWS, Git e GitHub, IA" />
+  <img src="habilidades-4.svg" width="100%" alt="Código limpo por trás de cada tela. Habilidades: Java, Spring Boot, SQL, APIs REST, testes unitários, AWS, Git e GitHub, IA" />
 </p>
 
 <p align="center">
