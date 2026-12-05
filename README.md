@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="sobre.svg" width="100%" alt="Sobre: estudante de Engenharia de Software com foco em desenvolvimento back-end usando Java, Spring Boot, SQL, APIs REST e testes unitários" />
+  <a href="https://www.linkedin.com/in/rodrigo-pmuniz"><img src="btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rodrigo-pmuniz"><img src="btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
+  <img src="sobre.svg" width="100%" alt="Sobre: estudante de Engenharia de Software com foco em desenvolvimento back-end usando Java, Spring Boot, SQL, APIs REST e testes unitários" />
 </p>
 
 <p align="center">
