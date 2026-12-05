@@ -14,6 +14,7 @@
   <img src="sobre.svg" width="100%" alt="Sobre: estudante de Engenharia de Software com foco em desenvolvimento back-end usando Java, Spring Boot, SQL, APIs REST e testes unitários" />
 </p>
 
+
 <p align="center">
   <img src="rodape.svg" width="100%" alt="MUNIZ escrito em pontos" />
 </p>
