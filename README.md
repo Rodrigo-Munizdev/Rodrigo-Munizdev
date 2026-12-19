@@ -1,8 +1,8 @@
 ## Back-end Developer
 
 <p>
-  <a href="https://www.linkedin.com/in/rodrigo-pmuniz"><img src="btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
-  <a href="mailto:rodrigomunizconta@gmail.com"><img src="btn-email.svg" height="44" alt="E-mail" /></a>
+  <a href="https://www.linkedin.com/in/rodrigo-pmuniz"><img src="linkedin.svg" height="32" alt="LinkedIn" /></a>
+  <a href="mailto:rodrigomunizconta@gmail.com"><img src="email.svg" height="32" alt="E-mail" /></a>
 </p>
 
 > Software Engineering student focused on back-end development using Java, Spring Boot, SQL, REST APIs, and unit testing. I have professional experience in industrial and corporate environments, providing a practical perspective on developing solutions for process automation and operational efficiency improvements. Continuously expanding my technical skills, I work on practical projects applying object-oriented programming principles, layered architecture, API integration, version control (Git/GitHub), and development best practices, including writing clean, maintainable, and scalable code.
@@ -22,3 +22,4 @@
   <img src="icone-sql.svg" height="48" alt="SQL" />
   <img src="https://skillicons.dev/icons?i=python,aws,ts,react,nextjs,git,github&perline=10" alt="Python, AWS, TypeScript, React, Next.js, Git, GitHub" />
 </p>
+
